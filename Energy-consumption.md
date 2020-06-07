@@ -8,7 +8,7 @@ I can run ulp program once at start and this program should read all data in RTC
 # possible problems using ULP
 - I need use only special RTC PINS for reading data from sensors, it means I need to use non standard i2c pins
 - I need to separate sensor logic from display (if I use i2c display)
-- can i write small asm code for 5 sensors
+- Can i write small asm code for 5 sensors? (8kb limit for data and code!)
 - I need to read data via ulp and via main processor concurrental (at least at first time)
 
 # Progress
