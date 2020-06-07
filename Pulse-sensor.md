@@ -1,4 +1,5 @@
-Right now i have MAX30102, but i don't like interface, hard to work with ulp coprocessor.
+Right now i have MAX30102, but i don't like interface, hard to work with ulp coprocessor. Maybe look at MAX32664 + 
+MAX30102 connection.
 
 Other candidate, but can't find  
 Si1143
