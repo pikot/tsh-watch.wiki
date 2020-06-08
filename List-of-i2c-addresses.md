@@ -1,0 +1,8 @@
+This information can prevent collision 
+
+* 60	0x3C	oled
+* 64	0x40	ina219
+* 87	0x57	MAX3010x
+* 91	0x5B 	MLX90615
+* 104	0x68	DS3231 RTC
+* 106	0x6A	LSM6DS3TR // I use up for address pin(forgot which one)
