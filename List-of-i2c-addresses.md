@@ -5,4 +5,4 @@ This information can prevent collision
 * 87	0x57	MAX3010x
 * 91	0x5B 	MLX90615
 * 104	0x68	DS3231 RTC
-* 106	0x6A	LSM6DS3TR // I use up for address pin(forgot which one)
+* 106	0x6A	LSM6DS3TR // if the SDO/SA0 pin is connected to ground, the LSb value is ‘0’ (address 1101010b).
