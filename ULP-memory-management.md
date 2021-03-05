@@ -1,18 +1,58 @@
 Main idea is to fit in memory as many modules as possible. So i want to understand memory consumption for each module.
 
 
-### Memory consumption for ulp program. 
-Zero modules, only statistics data and error flags
+## Memory profiling for ulp program. 
+### Zero modules, only statistics data and error flags
 
-DS3231
+readfifo30100 1784 - 1460 = 324 :')
 
-INA219
+writeMULTY    1460 - 1300 = 160 
 
-LSM6DS3
+readMULTY     1300 - 1088 = 212
 
-MLX90615
+read16        1088 - 956  = 132
 
-BME280
+read8         956  - 872  = 84
 
-MAX30100
+write16       872  - 696  = 176
+
+write8 	      696  - 544  = 152
+
+popfail, fail 544  - 504  = 40
+
+I2c util vars 504  - 504  Hmmmm???
+
+store_mem     504  - 488  = 16
+
+Inc sample_counter. 488 - 472 = 16
+
+wake_up        472 - 448  = 24
+
+waitMs         448 - 420  = 28
+
+i2c_read_byte  420 - 332  = 88 
+
+i2c_write_byte 332 - 268  = 64
+
+i2c_read_bit   268 - 224  = 44
+
+i2c_write_bit  224 - 172  = 52
+
+i2c_stop_cond  172 - 116  = 56
+
+i2c_start_cond 116 - 20   = 96
+
+move r3, stackEnd 20 - 16 = 4
+
+### DS3231
+
+### INA219
+
+### LSM6DS3
+
+### MLX90615
+
+### BME280
+
+### MAX30100
 
