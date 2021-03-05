@@ -67,7 +67,7 @@ All other logic for on/off sensor -- 4632 - 4064 = 568
 
 ### BME280
 
-Bmw280 (onlyPreassureCALIBR) 5396 
+Bmw280 (onlyPreassureCALIBR reading) 5396 - 4632 = 764 (best case, create multy read for 16 byte)
 
 ### MAX30100
 
