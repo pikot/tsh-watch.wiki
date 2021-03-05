@@ -44,15 +44,33 @@ i2c_start_cond 116 - 20   = 96
 
 move r3, stackEnd 20 - 16 = 4
 
-### DS3231
+As resul --- All i2c except multi and fifo 1032
 
 ### INA219
 
+Ina219. 1884 - 1032 = 852. ????? big
+
 ### LSM6DS3
+
+lsm6ds3 3076 - 1884 = 1192. ????? too big ()
 
 ### MLX90615
 
+mlx90615 (+ readMULTY) 3680 - 3076 = 604
+
+### DS3231
+
+ds3231 (+ writeMULTY)  4064 - 3680 = 384 
+
+
+All other logic for on/off sensor -- 4632 - 4064 = 568
+
 ### BME280
 
+Bmw280 (onlyPreassureCALIBR) 5396 
+
 ### MAX30100
+
+
+
 
