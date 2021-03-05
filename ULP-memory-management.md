@@ -44,7 +44,7 @@ i2c_start_cond 116 - 20   = 96
 
 move r3, stackEnd 20 - 16 = 4
 
-As resulr --- All i2c except multi and fifo 1032
+AS RESULT --- init main program and i2c except multi and fifo ~ 1032
 
 ### INA219
 
