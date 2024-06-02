@@ -1,5 +1,6 @@
 This information can prevent collision 
 
+* 24    0x24    BMA400 
 * 60	0x3C	oled
 * 64	0x40	ina219
 * 87	0x57	MAX3010x
